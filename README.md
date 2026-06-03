@@ -1,6 +1,6 @@
 # ContentFlow AI — Video & Social Content Automation Studio
 
-ContentFlow AI is a local-first video and social content automation studio. It has two workflows in one tool:
+ContentFlow is a local-first video and social content automation studio. It has two workflows in one tool:
 
 1. **Free local faceless MP4 mode** — creates real vertical MP4 videos locally without Runway, Veo, Luma, or paid video-generation credits.
 2. **Optional video API / prompt-pack mode** — prepares provider-ready prompts, payloads, cURL commands, and workflows for Replicate, Hugging Face, fal.ai, Generic REST APIs, Runway, Luma, Veo, Pika, Kling, and similar tools.
@@ -277,20 +277,6 @@ Runway/Luma/Veo/Pika/Kling workflows can be used as prompt-pack/manual-workflow 
 7. Open **Local Asset Factory** and generate thumbnail / first frames.
 8. Switch to **Mode 2 API Studio** to inspect text-to-video and image-to-video payloads.
 9. Open **Export Center** and download the full ZIP.
-
----
-
-## Suggested repo name
-
-```text
-ContentFlow-AI
-```
-
-## Suggested GitHub description
-
-```text
-AI video and social content automation studio for local faceless MP4 generation, scripts, storyboards, prompt packs, captions, campaign calendars, ad variants, batch content, and optional video API workflows.
-```
 
 ---
 
